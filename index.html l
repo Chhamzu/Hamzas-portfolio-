@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Hamza Saeed | Game Developer</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial, sans-serif;
+background:#0b0f19;
+color:white;
+text-align:center;
+}
+
+section{padding:60px 20px;}
+
+h1{font-size:48px;margin-bottom:10px;}
+h2{font-size:32px;margin-bottom:20px;}
+
+.card{
+background:#151a2e;
+padding:20px;
+margin:15px;
+border-radius:15px;
+display:inline-block;
+max-width:300px;
+}
+
+a{
+color:#00ffd5;
+text-decoration:none;
+}
+</style>
+</head>
+
+<body>
+
+<section>
+<h1>Hamza Saeed</h1>
+<p>Game Developer • Unity Specialist • Creative Designer</p>
+</section>
+
+<section>
+<h2>About Me</h2>
+<p>
+Passionate game developer from Punjab, Pakistan specializing in Unity 2D & 3D.
+I create games using C#, Blender, and creative design tools.
+</p>
+</section>
+
+<section>
+<h2>Skills</h2>
+<div class="card">Unity 2D & 3D</div>
+<div class="card">C# Programming</div>
+<div class="card">Blender 3D Modeling</div>
+<div class="card">Graphic Design</div>
+<div class="card">Video Editing</div>
+</section>
+
+<section>
+<h2>Projects</h2>
+<div class="card">
+<h3>Flappy Bird Style Game</h3>
+<p>Unity 2D game with scoring and obstacle system.</p>
+</div>
+
+<div class="card">
+<h3>Endless Runner Ball Game</h3>
+<p>Unity 3D endless runner gameplay.</p>
+</div>
+</section>
+
+<section>
+<h2>Contact</h2>
+<p>📞 03280340345</p>
+<p>📧 alexanderhamzu@gmail.com</p>
+<p>📧 hustlers.info.pk@gmail.com</p>
+<p>📷 Instagram: alexander_hamh</p>
+</section>
+
+</body>
+</html>
